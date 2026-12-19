@@ -1,0 +1,18 @@
+<?php
+
+namespace Tests\Feature;
+
+use Tests\TestCase;
+
+class ExampleTest extends TestCase
+{
+    /**
+     * Tamu yang membuka beranda diarahkan ke halaman login.
+     */
+    public function test_guest_is_redirected_to_login_from_home()
+    {
+        $response = $this->get('/');
+
+        $response->assertRedirect(route('login'));
+    }
+}

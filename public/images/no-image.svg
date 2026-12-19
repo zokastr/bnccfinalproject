@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tidak ada foto">
+  <rect width="400" height="300" fill="#eef1f4"/>
+  <g fill="none" stroke="#a3acb9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="130" y="90" width="140" height="120" rx="14"/>
+    <circle cx="170" cy="128" r="12"/>
+    <path d="M136 198 L184 154 L216 182 L238 164 L266 192"/>
+  </g>
+  <text x="200" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#a3acb9">Belum ada foto</text>
+</svg>
